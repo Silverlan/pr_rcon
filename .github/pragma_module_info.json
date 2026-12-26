@@ -1,7 +1,6 @@
 {
     "name": "Remote Console",
     "module_name": "pr_rcon",
-    "module_type": "shared",
     "install_directory": "modules/",
-    "release_directory": ""
+    "release_directory": "DEFAULT"
 }
