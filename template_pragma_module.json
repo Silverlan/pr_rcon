@@ -1,6 +1,6 @@
 {
-    "name": "Project Name",
-    "module_name": "pr_module",
+    "name": "Remote Console",
+    "module_name": "pr_rcon",
     "module_type": "shared",
     "install_directory": "modules/",
     "release_directory": ""
